@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "da01031790bb957d6345b424",
+  "owner": "uxmwvk",
+  "repo": "page-03dc54be43c1733fefc32ffa",
+  "title": "Eruca",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "03dc54be43c1733fefc32ffa",
+      "a": "Eruca",
+      "b": "2027官方最新地址导航",
+      "entity": "Eruca",
+      "brand": "Eruca",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ab877b05a1899e24871c17f0e6e373386b894a19adfff3ce64d41fcdd17bd090",
+      "content": {
+        "primary_entity": "Eruca",
+        "keyword1": "Eruca",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选用 Clash、Shadowrocket、v2rayN、Karing 或 sing-box，导入订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "根据日常设备数量与流量需求选定套餐，搭配对应客户端导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，快速接入",
+          "AI_DESCRIPTION": "，Eruca 提供基础版、旗舰版与团队版三档套餐，按设备数量与月流量区分。基础版适合单人轻度使用，旗舰版主打流媒体解锁与 IPLC 专线游戏加速，团队版面向多设备协同场景。导入订阅后可在主流客户端中使用，按需选择设备端并按说明配置即可。",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和订阅周期三个角度切入，先明确使用场景，再对比三档套餐，更容易找到匹配方案。",
+          "AI_FEATURES_TITLE": "套餐选择维度",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用设备数选择即可。",
+          "AI_FEATURE_TEXT_2": "100GB、300GB 与 1000GB 月流量分别对应轻度、日常与多设备高消耗场景。",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供年付方案，按年付价格更低，长期使用更合适。",
+          "AI_FEATURE_TITLE_1": "按设备数量选",
+          "AI_FEATURE_TITLE_2": "按流量需求选",
+          "AI_FEATURE_TITLE_3": "按订阅周期选",
+          "AI_GUIDE_INTRO": "结合设备数量与流量需求选定套餐，再按客户端说明导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "Eruca 是一款面向中文用户的海外加速服务，提供基础版、旗舰版与团队版三档套餐，覆盖从轻度浏览到多设备协同的不同需求。按设备数量与月流量选择套餐，搭配常用客户端导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选择合适套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖单人至团队场景",
+          "AI_HIGHLIGHT_2": "年付价格更优，长期使用更划算",
+          "AI_HIGHLIGHT_3": "支持主流客户端导入订阅使用",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，含 100GB 流量与 3 台设备；旗舰版 ¥35/月或 ¥350/年，含 300GB 流量、5 台设备与 IPLC 专线；团队版 ¥85/月或 ¥850/年，含 1000GB 流量与 20 台设备。按设备数量与流量需求选择。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据常用设备数量与月流量消耗，在基础版、旗舰版和团队版之间选定套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数、流量额度与线路类型，确认与自己的使用场景匹配。",
+          "AI_STEP_TEXT_3": "按所用客户端文档导入订阅信息，完成配置后即可在设备上使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "轻松选择 Eruca 套餐",
+          "AI_FAQ_ANSWER_1": "基础版 ¥15/月，年付 ¥150；旗舰版 ¥35/月，年付 ¥350；团队版 ¥85/月，年付 ¥850。按年付相当于免去两个月费用，适合长期使用者。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台设备同时在线。设备数量按套餐递增，多人共享建议直接选团队版。",
+          "AI_FAQ_ANSWER_3": "基础版为普通线路节点池，旗舰版和团队版提供原生流媒体解锁；旗舰版额外有 IPLC 专线游戏加速优化，对延迟敏感的场景更合适。",
+          "AI_FAQ_ANSWER_4": "在订阅页复制订阅链接，打开对应客户端如 Clash、Shadowrocket 或 v2rayN，新增订阅并粘贴链接，更新节点后选择延迟较低的线路即可。",
+          "AI_FAQ_ANSWER_5": "套餐权益不同。团队版可开具企业定制路由，旗舰版和团队版有优先工单支持。如需升级，可在购买后联系支持调整，按剩余周期补差价。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Eruca 套餐价格和年付优惠是怎样的？",
+          "AI_FAQ_QUESTION_2": "不同套餐支持多少台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "旗舰版的流媒体解锁和游戏加速与基础版有何区别？",
+          "AI_FAQ_QUESTION_4": "如何把 Eruca 订阅导入客户端？",
+          "AI_FAQ_QUESTION_5": "可以中途升级套餐吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zkwcq.com",
+    "host": "zkwcq.com"
+  },
+  "file_hashes": {
+    "index.html": "9139c1c991f180966361e08d40eb7293c1f6cb800bd56d3b587077e2bd241fd6",
+    "sitemap.xml": "ba46829b72999e68a4c2fe680ba74fe68d2c52f6ff005227ec4373d30154f877",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ae3caa79277a88ac132f5593f81beaf90732d54c974e7b06a5a3a6ac05e1b601",
+    "robots.txt": "36be663fbe4b27997dcd4b690dbb9a8e031e2d118d0151191485a4dab70635de",
+    "cd4b98cd55225b253b9b8e3847dae7a0.txt": "c8e7caea8970da033feab1cd0e1104f294ec3a5cca4e216cc2627270e1939b4c"
+  },
+  "revision": "9dc07d40b3deb10a22f34a19c656371709a5c3611ecd27d46099e5595e087356"
+}
